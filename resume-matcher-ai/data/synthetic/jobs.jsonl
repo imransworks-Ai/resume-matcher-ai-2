@@ -1,0 +1,60 @@
+{"job_id": "JOB-0001", "title": "Lead Data Engineer", "required_skills": ["python ", "CI CD ", "Postgres"], "preferred_skills": ["Amazon Web Services", "linux ", "pandas"], "created_at": "2026-09-13T23:06:00Z"}
+{"job_id": "JOB-0002", "title": "Associate Software Engineer", "required_skills": ["docker", "linux ", "REST API"], "preferred_skills": [" python", "CI CD ", "node js"], "created_at": "2026-08-12T01:10:00Z"}
+{"job_id": "JOB-0003", "title": "Junior Backend Engineer", "required_skills": ["linux", "Fast API", "Redis"], "preferred_skills": ["Django ", "psql"], "created_at": "2026-07-18T15:38:00Z"}
+{"job_id": "JOB-0004", "title": "Software Engineer", "required_skills": ["linux ", "docker ", "js ", "sql"], "preferred_skills": ["Node Js"], "created_at": "2026-08-06T20:03:00Z"}
+{"job_id": "JOB-0005", "title": "Lead Full-Stack Developer", "required_skills": ["python", "NodeJS", "Postgres"], "preferred_skills": ["mongodb "], "created_at": "2026-08-09T17:06:00Z"}
+{"job_id": "JOB-0006", "title": "Associate Backend Engineer", "required_skills": ["Django", "GitHub", "Redis", "docker"], "preferred_skills": ["SQL", "linux"], "created_at": "2026-07-17T01:31:00Z"}
+{"job_id": "JOB-0007", "title": "Senior AI Engineer", "required_skills": ["docker ", "rest api ", "PyTorch"], "preferred_skills": ["aws cloud ", "Git"], "created_at": "2026-09-10T20:43:00Z"}
+{"job_id": "JOB-0008", "title": "Lead Data Scientist", "required_skills": ["sklearn ", "Tensor Flow", "Git"], "preferred_skills": ["nlp ", "Postgre Sql", "Sql "], "created_at": "2026-09-02T07:09:00Z"}
+{"job_id": "JOB-0009", "title": "Associate Data Engineer", "required_skills": ["Docker", "linux", "redis"], "preferred_skills": ["aws", "GitHub Actions", "pandas "], "created_at": "2026-06-14T08:42:00Z"}
+{"job_id": "JOB-0010", "title": "AI Engineer", "required_skills": ["git", "docker", "Pandas", "RESTful APIs"], "preferred_skills": ["aws", "Fast API"], "created_at": "2026-08-15T17:44:00Z"}
+{"job_id": "JOB-0011", "title": "Associate Frontend Developer", "required_skills": ["JavaScript", "node.js ", "Git/GitHub"], "preferred_skills": ["HTML/CSS", "React"], "created_at": "2026-06-11T04:10:00Z"}
+{"job_id": "JOB-0012", "title": "Lead AI Engineer", "required_skills": ["Amazon Web Services", "REST", "nlp"], "preferred_skills": ["pandas"], "created_at": "2026-10-13T15:35:00Z"}
+{"job_id": "JOB-0013", "title": "Associate Python Developer", "required_skills": ["rest api ", "redis cache ", "GitHub"], "preferred_skills": ["sql"], "created_at": "2026-09-07T18:50:00Z"}
+{"job_id": "JOB-0014", "title": "Associate Python Developer", "required_skills": ["Redis", "Docker Engine", "postgres ", "Django "], "preferred_skills": ["ANSI SQL", "git ", "fastapi"], "created_at": "2026-10-25T20:49:00Z"}
+{"job_id": "JOB-0015", "title": "Junior AI Engineer", "required_skills": ["torch", "Docker Engine", "pandas "], "preferred_skills": ["FastAPI", "REST", "python "], "created_at": "2026-10-04T13:54:00Z"}
+{"job_id": "JOB-0016", "title": "Associate Software Engineer", "required_skills": ["git", "ANSI SQL", "linux "], "preferred_skills": ["RESTful APIs", "docker ", "CI/CD"], "created_at": "2026-07-16T20:48:00Z"}
+{"job_id": "JOB-0017", "title": "Associate DevOps Engineer", "required_skills": ["CI/CD", "linux ", "kubernetes", "docker "], "preferred_skills": ["Git/GitHub", "redis"], "created_at": "2026-07-24T02:15:00Z"}
+{"job_id": "JOB-0018", "title": "ML Engineer", "required_skills": ["python ", "Ubuntu Linux", "git"], "preferred_skills": ["sklearn "], "created_at": "2026-06-19T23:50:00Z"}
+{"job_id": "JOB-0019", "title": "Associate Backend Engineer", "required_skills": ["python ", "REST", "Sql "], "preferred_skills": ["django framework"], "created_at": "2026-08-16T21:04:00Z"}
+{"job_id": "JOB-0020", "title": "Backend Engineer", "required_skills": ["Python3", "Postgres", "docker"], "preferred_skills": ["Ubuntu Linux"], "created_at": "2026-09-08T06:14:00Z"}
+{"job_id": "JOB-0021", "title": "Junior DevOps Engineer", "required_skills": ["Linux", "redis cache ", "python"], "preferred_skills": ["kubernetes", "Docker Engine", "git "], "created_at": "2026-08-24T06:25:00Z"}
+{"job_id": "JOB-0022", "title": "Associate Data Scientist", "required_skills": ["pandas", "scikit-learn", "sql"], "preferred_skills": ["Tensor Flow", "git ", "NLP"], "created_at": "2026-06-10T20:34:00Z"}
+{"job_id": "JOB-0023", "title": "Full-Stack Developer", "required_skills": ["Node Js", "javascript", "docker "], "preferred_skills": ["Python", "sql"], "created_at": "2026-08-26T21:29:00Z"}
+{"job_id": "JOB-0024", "title": "Senior Full-Stack Developer", "required_skills": ["Git/GitHub", "SQL", "javascript"], "preferred_skills": ["mongodb ", "React.js", "TS"], "created_at": "2026-10-07T01:08:00Z"}
+{"job_id": "JOB-0025", "title": "Python Developer", "required_skills": ["ANSI SQL", "Python3", "docker ", "django framework"], "preferred_skills": ["RESTful APIs", "fastapi", "Git/GitHub"], "created_at": "2026-06-08T13:31:00Z"}
+{"job_id": "JOB-0026", "title": "Data Scientist", "required_skills": ["sklearn", " python", "postgres ", "PANDAS"], "preferred_skills": ["SQL", "nlp "], "created_at": "2026-10-28T13:05:00Z"}
+{"job_id": "JOB-0027", "title": "Junior Full-Stack Developer", "required_skills": ["node.js ", "sql", "TS", "docker "], "preferred_skills": ["Python3", "git ", "MongoDB"], "created_at": "2026-09-04T18:41:00Z"}
+{"job_id": "JOB-0028", "title": "Lead Frontend Developer", "required_skills": ["Node.js", "ts ", "git"], "preferred_skills": ["JavaScript"], "created_at": "2026-07-08T03:53:00Z"}
+{"job_id": "JOB-0029", "title": "Lead Backend Engineer", "required_skills": ["RESTful APIs", "GitHub", "PostgreSQL", "Python3"], "preferred_skills": ["Django", "Fast API", "Docker Engine"], "created_at": "2026-06-03T18:10:00Z"}
+{"job_id": "JOB-0030", "title": "Junior Data Scientist", "required_skills": ["python", "nlp ", "git", "Scikit-Learn"], "preferred_skills": ["tensorflow", "sql", "Postgre Sql"], "created_at": "2026-06-19T19:15:00Z"}
+{"job_id": "JOB-0031", "title": "Senior Python Developer", "required_skills": ["Redis", "RESTful APIs", "Git/GitHub"], "preferred_skills": ["linux ", "docker ", "sql"], "created_at": "2026-06-20T07:49:00Z"}
+{"job_id": "JOB-0032", "title": "Lead Python Developer", "required_skills": ["REST", "Ubuntu Linux", "redis cache ", "docker"], "preferred_skills": ["django", "ANSI SQL"], "created_at": "2026-10-18T11:46:00Z"}
+{"job_id": "JOB-0033", "title": "Python Developer", "required_skills": ["Git", "docker", "python ", "REST API"], "preferred_skills": ["redis", "django"], "created_at": "2026-09-17T19:55:00Z"}
+{"job_id": "JOB-0034", "title": "ML Engineer", "required_skills": ["pandas", "linux", "Py Torch"], "preferred_skills": ["python ", "docker", "tensorflow"], "created_at": "2026-08-05T02:53:00Z"}
+{"job_id": "JOB-0035", "title": "AI Engineer", "required_skills": ["aws cloud ", "FastAPI", "docker "], "preferred_skills": ["Python", "torch", "Git"], "created_at": "2026-07-02T20:25:00Z"}
+{"job_id": "JOB-0036", "title": "Backend Engineer", "required_skills": ["Docker Engine", "FastAPI", "Sql ", "redis cache "], "preferred_skills": ["Linux", "postgres "], "created_at": "2026-06-03T10:57:00Z"}
+{"job_id": "JOB-0037", "title": "Lead Python Developer", "required_skills": ["linux ", "ANSI SQL", "Django"], "preferred_skills": ["python", "REST"], "created_at": "2026-10-12T13:18:00Z"}
+{"job_id": "JOB-0038", "title": "Senior AI Engineer", "required_skills": ["Docker", "nlp ", "Fast API"], "preferred_skills": ["REST API"], "created_at": "2026-10-15T01:19:00Z"}
+{"job_id": "JOB-0039", "title": "Lead DevOps Engineer", "required_skills": ["aws", " python", "K8s", "linux"], "preferred_skills": ["Git", "GitHub Actions", "redis"], "created_at": "2026-09-28T02:43:00Z"}
+{"job_id": "JOB-0040", "title": "Lead Data Scientist", "required_skills": ["tf", "Sql ", "scikit-learn"], "preferred_skills": ["Natural Language Processing"], "created_at": "2026-07-06T01:15:00Z"}
+{"job_id": "JOB-0041", "title": "Full-Stack Developer", "required_skills": ["React", "MongoDB", "JavaScript", "Postgres"], "preferred_skills": ["typescript", "Sql ", "Git"], "created_at": "2026-06-29T18:32:00Z"}
+{"job_id": "JOB-0042", "title": "Junior Data Scientist", "required_skills": ["Git/GitHub", "python ", "sklearn ", "pandas"], "preferred_skills": ["PostgreSQL", "Tensor Flow"], "created_at": "2026-09-08T20:21:00Z"}
+{"job_id": "JOB-0043", "title": "Lead Software Engineer", "required_skills": ["Node.js", "Python3", "CI/CD"], "preferred_skills": ["JavaScript", "REST"], "created_at": "2026-07-20T18:14:00Z"}
+{"job_id": "JOB-0044", "title": "AI Engineer", "required_skills": ["REST API", "Amazon Web Services", "nlp "], "preferred_skills": ["FastAPI"], "created_at": "2026-09-01T22:50:00Z"}
+{"job_id": "JOB-0045", "title": "Associate Full-Stack Developer", "required_skills": ["javascript", "Git", "node js", "python "], "preferred_skills": ["ReactJS", "Sql ", "mongo"], "created_at": "2026-08-11T23:47:00Z"}
+{"job_id": "JOB-0046", "title": "Python Developer", "required_skills": ["postgres ", "Docker Engine", "python"], "preferred_skills": ["Redis", "django framework", "fastapi"], "created_at": "2026-06-28T23:49:00Z"}
+{"job_id": "JOB-0047", "title": "Associate DevOps Engineer", "required_skills": ["ci/cd", "redis cache ", "aws"], "preferred_skills": ["linux", "k8s "], "created_at": "2026-07-09T00:20:00Z"}
+{"job_id": "JOB-0048", "title": "Associate Python Developer", "required_skills": ["redis cache ", "Django", "RESTful APIs", "python "], "preferred_skills": ["Postgres"], "created_at": "2026-09-06T09:32:00Z"}
+{"job_id": "JOB-0049", "title": "Backend Engineer", "required_skills": ["Postgres", "REST API", "Ubuntu Linux", "fastapi"], "preferred_skills": ["docker", "python"], "created_at": "2026-06-25T07:43:00Z"}
+{"job_id": "JOB-0050", "title": "Backend Engineer", "required_skills": ["REST", "django framework", "linux "], "preferred_skills": ["Redis", "docker", "git"], "created_at": "2026-07-04T20:48:00Z"}
+{"job_id": "JOB-0051", "title": "Junior ML Engineer", "required_skills": ["pandas", "Docker", "tensorflow", "ANSI SQL"], "preferred_skills": ["linux "], "created_at": "2026-07-08T07:11:00Z"}
+{"job_id": "JOB-0052", "title": "Senior Data Scientist", "required_skills": ["tf", "GitHub", " python"], "preferred_skills": ["Postgre Sql", "SQL"], "created_at": "2026-10-10T11:36:00Z"}
+{"job_id": "JOB-0053", "title": "Junior Python Developer", "required_skills": [" python", "SQL", "docker", "rest api "], "preferred_skills": ["redis", "psql"], "created_at": "2026-08-10T21:34:00Z"}
+{"job_id": "JOB-0054", "title": "AI Engineer", "required_skills": ["aws cloud ", "REST", "Git", " python"], "preferred_skills": ["Pandas"], "created_at": "2026-06-27T06:27:00Z"}
+{"job_id": "JOB-0055", "title": "Lead Full-Stack Developer", "required_skills": ["Postgre Sql", "sql", "mongodb "], "preferred_skills": ["JavaScript", "TS"], "created_at": "2026-08-22T23:09:00Z"}
+{"job_id": "JOB-0056", "title": "Associate Data Scientist", "required_skills": ["PANDAS", "nlp", "ANSI SQL"], "preferred_skills": ["sklearn "], "created_at": "2026-06-16T21:42:00Z"}
+{"job_id": "JOB-0057", "title": "Associate Backend Engineer", "required_skills": ["Django ", "linux ", "git ", "fastapi"], "preferred_skills": ["Redis", "python", "sql"], "created_at": "2026-07-27T10:56:00Z"}
+{"job_id": "JOB-0058", "title": "Lead Backend Engineer", "required_skills": ["REST", "linux", "git", "Postgre Sql"], "preferred_skills": ["Python3"], "created_at": "2026-09-20T01:19:00Z"}
+{"job_id": "JOB-0059", "title": "Senior Data Engineer", "required_skills": [" python", "pandas", "AWS", "Postgres"], "preferred_skills": ["linux"], "created_at": "2026-09-23T19:33:00Z"}
+{"job_id": "JOB-0060", "title": "Backend Engineer", "required_skills": ["Python", "psql", "Redis"], "preferred_skills": ["linux"], "created_at": "2026-06-10T07:13:00Z"}
