@@ -1,0 +1,41 @@
+{
+  "dataset_name": "golden_eval",
+  "version": "1.0",
+  "rubric_version": "1.0",
+  "file": "golden_eval_v1.0.jsonl",
+  "jobs_file": "golden_eval_jobs_v1.0.jsonl",
+  "candidates_file": "golden_eval_candidates_v1.0.jsonl",
+  "pair_count": 120,
+  "job_count": 10,
+  "role_families": [
+    "ai_ml",
+    "backend",
+    "frontend",
+    "data",
+    "devops_cloud"
+  ],
+  "label_counts": {
+    "3": 25,
+    "2": 30,
+    "1": 30,
+    "0": 35
+  },
+  "hard_negative_count": 30,
+  "fresh_grad_count": 30,
+  "fresh_grad_label_counts": {
+    "3": 5,
+    "2": 8,
+    "1": 9,
+    "0": 8
+  },
+  "length_bucket_counts": {
+    "short": 40,
+    "medium": 50,
+    "long": 30
+  },
+  "normalizer_trap_count": 66,
+  "annotation_method": "deterministic_rubric_template_seed42",
+  "human_double_annotation_status": "pending",
+  "sha256": "28324cae58ebc2edc689ea63799c5d9a213693f88d1b5dcb7e176b50aeb689df",
+  "status": "frozen_synthetic_v1"
+}
